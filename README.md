@@ -1,6 +1,6 @@
 # Artificial Chaos
 
-> **Status:** feature-frozen, pinned to pygamine v0.24.0. Not actively developed.
+> **Status:** feature-frozen, pinned to pygamine v1.0.0-14 (0049da0). Not actively developed.
 
 ![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/vectorviolet/artifical-chaos/main/.github/badges/coverage.json)
 
