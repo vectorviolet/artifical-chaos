@@ -114,4 +114,6 @@ Umutcan Ekinci — [umutcannekinci@gmail.com](mailto:umutcannekinci@gmail.com)
 
 ## License
 
-See [LICENSE](LICENSE) (MIT).
+See [LICENSE](LICENSE) (MIT). It covers the code and the game's own art (including the
+AI-generated title image). Bundled third-party assets keep their own licenses, listed in
+[CREDITS.md](CREDITS.md).
