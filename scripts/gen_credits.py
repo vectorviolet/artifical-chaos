@@ -52,7 +52,7 @@ def render(data: dict) -> str:
     lines += [""]
     if own:
         lines += [
-            "Made for this game by its developer: "
+            "Made for this game by its developer; MIT, like the code: "
             + ", ".join(rel.split("/")[-1] for rel in own)
             + " (in assets/"
             + ", assets/".join(rel.rsplit("/", 1)[0] for rel in own)
@@ -61,7 +61,7 @@ def render(data: dict) -> str:
         ]
     ai = sorted(rel for rel, entry in files.items() if entry["source"] == "ai-generated")
     if ai:
-        lines += ["### AI-generated content", ""]
+        lines += ["### AI-generated content", "", "Released under the game's MIT license, like the code.", ""]
         lines += [f"- {rel}: {files[rel]['note']}" for rel in ai]
         lines += [""]
     unknown = sorted(rel for rel, entry in files.items() if entry["source"] == "unknown")
