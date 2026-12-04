@@ -40,6 +40,9 @@ rule ("walk near guy, guy joins") into the actual point of the game: you're
 not building an army from scratch, you're **liberating** one, one soldier at
 a time, while the drones try to stop you.
 
+The planned campaign structure (levels, carried squad, branching endings, bosses) is a design
+proposal in [docs/design/campaign.md](docs/design/campaign.md), awaiting the owner's picks.
+
 ## Core pillars
 
 - **Freeing, not recruiting.** Every soldier you reach is a small win with a
